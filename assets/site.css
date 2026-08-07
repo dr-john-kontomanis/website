@@ -203,9 +203,9 @@
    Client requests (2026-07-18)
    ============================================================ */
 /* Emphasis accents in titles: upright, bold, vivid azure */
-:root{--azure:#1e90ff;}
-h1 em, h2 em, h3 em,
-.hero h1 .it,
+:root{--azure:#00BFFF;}
+h1 em, h2 em, h3 em, h1 i, h2 i, h3 i,
+.hero h1 .it, .hero h1 i, i, em,
 .page-hero h1 em, .prose h2 em, .prose h3 em,
 .about-body h2 em, .center-head h2 em, .shead h2 em,
 .contact h2 em, .cta h2 em, .map-panel h3 em{
