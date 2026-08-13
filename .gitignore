@@ -4,6 +4,7 @@
 # Private / source materials — not part of the deployed website
 ΒΙΟΓΡΑΦΙΚΟ.odt
 /*.jpg
+ο χωρος μας/
 
 # Tooling / local
 .vercel/
